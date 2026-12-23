@@ -1,9 +1,22 @@
+# Dependencies & build outputs
 node_modules/
 dist/
+
+# Environment variables (keep .env.example tracked)
 .env
+.env.*
+!.env.example
+
+# AWS SSH keys (never commit private keys!)
+*.pem
+
+# Local databases & logs
 *.db
 *.sqlite
+*.sqlite-*
 todos.json
 *.log
+
+# OS files
 .DS_Store
 Thumbs.db
